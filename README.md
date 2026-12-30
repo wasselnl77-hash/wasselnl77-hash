@@ -43,7 +43,7 @@ my own programming language, for operating systems and fast programs. you don't 
 <b><a href="https://github.com/wasselnl77-hash/coal/releases/latest">download</a></b> · <b><a href="https://github.com/wasselnl77-hash/coal">code</a></b>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/wasselnl77-hash/drunk"><img src="assets/drunk.png" alt="the Drunk window with seven resolutions, a ball made of big pixels and a Play button" width="100%"></a>
+<a href="https://github.com/wasselnl77-hash/drunk"><img src="assets/drunk.png" alt="the Drunk window with ten resolutions, a ball made of big pixels, options and a Play button" width="100%"></a>
 <h3>Drunk</h3>
 it launches Sober. more FPS for roblox on linux: fewer pixels, stretched over the whole screen. written in Coal, uses 1.9 MB of memory and closes itself when the game starts.
 <br><br>
