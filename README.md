@@ -5,7 +5,7 @@
 
 ### so i made stuff instead.
 
-hi, i'm **EHS**. i make linux distros, a style language, a record player and a game about a slice of bread.
+hi, i'm **EHS**. i make linux distros, a programming language, a style language, a record player and a game about a slice of bread.
 i build most of it together with an AI, on a laptop with 7 GB of memory, usually when i should be asleep.
 
 **[my website](https://wasselnl77-hash.github.io/)** · **[TikTok](https://www.tiktok.com/@freelfs)** · **[YouTube](https://www.youtube.com/@Wasselnl77)** · **[PuzzleOS](https://wasselnl77-hash.github.io/puzzleos/)** · **[DSSL](https://dssl-sable.vercel.app)** · **[play Salad Days](https://salad-days-dssl.vercel.app)** · **[buy me a coffee](https://buymeacoffee.com/wassel)**
@@ -34,6 +34,22 @@ a linux desktop you can't break by accident. an update swaps the whole system fo
 ## other things i made
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/wasselnl77-hash/coal"><img src="assets/coal.png" alt="the operating system written in Coal, with three windows" width="100%"></a>
+<h3>Coal</h3>
+my own programming language, for operating systems and fast programs. you don't call functions, you send things to places. there is a whole operating system written in it, and it uses 588 KB of memory.
+<br><br>
+<b><a href="https://github.com/wasselnl77-hash/coal/releases/latest">download</a></b> · <b><a href="https://github.com/wasselnl77-hash/coal">code</a></b>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/wasselnl77-hash/drunk"><img src="assets/drunk.png" alt="the Drunk window with seven resolutions, a ball made of big pixels and a Play button" width="100%"></a>
+<h3>Drunk</h3>
+it launches Sober. more FPS for roblox on linux: fewer pixels, stretched over the whole screen. written in Coal, uses 1.9 MB of memory and closes itself when the game starts.
+<br><br>
+<b><a href="https://github.com/wasselnl77-hash/drunk/releases/latest">download</a></b> · <b><a href="https://github.com/wasselnl77-hash/drunk">code</a></b>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/wasselnl77-hash/plouk"><img src="assets/plouk.png" alt="Plouk playing a record" width="100%"></a>
@@ -111,6 +127,7 @@ it's discontinued. anyone can pick it up, just say where it's from. the pigeon i
 | **19 dec** | PuzzleOS 0.1 |
 | **25 dec** | PuzzleOS 0.5, yes, on christmas |
 | **27 dec** | PuzzleOS 0.6 |
+| **30 dec** | Coal lands on GitHub, and Drunk is the first app with a window written in it |
 
 <details>
 <summary><b>what is it all written in?</b></summary>
@@ -121,6 +138,8 @@ it's discontinued. anyone can pick it up, just say where it's from. the pigeon i
 - **JavaScript, TypeScript**: DSSL and its website
 - **Rust, JavaScript, Kotlin**: Plouk
 - **DSSL**: Salad Days and my website, because somebody has to use it
+- **Coal**: its operating system, and Drunk
+- **Blood**: the compiler for Coal
 
 </details>
 
